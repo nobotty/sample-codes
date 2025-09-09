@@ -1,8 +1,7 @@
-#include <bits/stdc++.h>
-using namespace std;
+#include <iostream>
 
 int main()
 {
-    cout << "Hello world!" << endl;
-    return 0;
+	std::cout << "Hello world!" << std::endl;
+	return 0;
 }
